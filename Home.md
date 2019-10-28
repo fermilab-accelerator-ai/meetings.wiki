@@ -1,6 +1,7 @@
 Welcome to the meetings wiki!
 
 ## Meetings Notes
+[2019/10/25](2019_10_25)
 
 [2019/10/11](2019_10_11)
 
