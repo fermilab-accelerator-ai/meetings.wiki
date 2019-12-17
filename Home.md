@@ -1,5 +1,9 @@
 Welcome to the meetings wiki!
 
+## Data Documentation
+
+[Important inputs for training](training_inputs)
+
 ## Meetings Notes
 
 [2019/11/08](2019_11_08)
