@@ -9,7 +9,7 @@ We need a list of all the variables we are logging and a short comment explainin
 |B:VIMAX||GMPS IMAX|AMPS|||
 ||B_VIMAX|GMPS IMAX|AMPS||regulation set point for Imax|
 |B:IMINER||GMPS IMIN Error reading|||error term used in the negative fb loop|
-|B:NGMPS||Number of GMPS supplies||||
+|B:NGMPS||Number of GMPS supplies|||Normally 4|
 |B:VINHBT||Inhibit setting value||||
 |B:GMPSFF||GMPS FeedForward start trigger||||
 |B:GMPSBT||GMPS OFF Bdot trigger|sec|||
