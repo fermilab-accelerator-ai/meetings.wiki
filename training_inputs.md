@@ -35,12 +35,12 @@ We need a list of all the variables we are logging and a short comment explainin
 |B:DCPG ||DC integral feedback gain   ||||
 |B:DCIG||DC proportional feedback gain||||
 |B:VIPHAS||IMIN/MCO phase setting |rads|||
-||B_ACMNPG|IMIN AC integral feedback gain|||pid loop gain settings|
-||B_ACMNIG|IMIN AC proportional feedback gain|||:|
-||B_ACMXPG|IMAX AC integral feedback gain|||:|
-||B_ACMXIG|IMAX AC proportional feedback gain|||:|
-||B_DCPG |DC integral feedback gain   |||:|
-||B_DCIG|DC proportional feedback gain|||\/|
+||B_ACMNPG|IMIN AC proportional feedback gain|||pid loop gain settings|
+||B_ACMNIG|IMIN AC integral feedback gain|||:|
+||B_ACMXPG|IMAX AC proportional feedback gain|||:|
+||B_ACMXIG|IMAX AC integral feedback gain|||:|
+||B_DCPG |DC proportional feedback gain   |||:|
+||B_DCIG|DC integral feedback gain|||\/|
 ||B_VIPHAS|IMIN/MCO phase setting |rads||timing related to tclk|
 |B:PS1VGP||V+ to ground  |Volts||Undersampled|
 |B:PS1VGM||V- to ground  |Volts||:|
